@@ -30,7 +30,7 @@ average = float(input("enter the average:"))
 if average < 25:
     print("fail")
 else:
-    print("pass")
+    print("passsss")
 
 #step3 combination
 a=float(input("enter the first number:"))#type_casting
